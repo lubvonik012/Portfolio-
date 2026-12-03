@@ -1,45 +1,48 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>EET.DEV | Mohammed Jamiu – AI Automation Specialist & Web Developer</title>
-<meta name="description" content="Mohammed Jamiu — AI Automation Specialist & Web Developer. I build. I sell. I trade. Web development, AI automation, copywriting, and digital products.">
-<meta name="theme-color" content="#0A0F0E">
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<title>MJ Build.io | AI Automation, Web Development & Digital Systems</title>
+<meta name="description" content="MJ Build.io — a borderless tech agency for founders, investors, and growing businesses. AI automation, web development, copywriting, SEO, resume writing, and digital products.">
+<meta name="theme-color" content="#F6F3EB">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700;800&family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 <style>
 :root {
-  --teal: #0E7A70;
-  --teal-dark: #0A5C54;
-  --teal-light: #14C4B2;
-  --teal-glow: rgba(20, 196, 178, 0.35);
+  --teal: #0B5E54;
+  --teal-mid: #148275;
+  --teal-light: #1AA695;
+  --teal-glow: rgba(20, 130, 117, 0.25);
   --gold: #C9962C;
-  --gold-light: #E0B65C;
-  --gold-glow: rgba(201, 150, 44, 0.35);
-  --bg: #0A0F0E;
-  --bg-2: #0D1413;
-  --card: rgba(255, 255, 255, 0.035);
-  --card-2: rgba(255, 255, 255, 0.06);
-  --ink: #F1EDE1;
-  --ink-soft: #C9C4B6;
-  --muted: #8A8578;
-  --muted-2: #5D5A52;
-  --border: rgba(20, 196, 178, 0.18);
-  --border-soft: rgba(255, 255, 255, 0.08);
+  --gold-light: #D8A848;
+  --gold-glow: rgba(201, 150, 44, 0.28);
+  --bg: #F6F3EB;
+  --bg-2: #EFECE2;
+  --card: rgba(255, 255, 255, 0.62);
+  --card-2: rgba(255, 255, 255, 0.82);
+  --card-solid: #FFFFFF;
+  --ink: #121A18;
+  --ink-soft: #2A3330;
+  --muted: #4A5552;
+  --muted-2: #7A8582;
+  --border: rgba(11, 94, 84, 0.16);
+  --border-soft: rgba(11, 94, 84, 0.09);
   --border-gold: rgba(201, 150, 44, 0.28);
-  --shadow-teal: 0 20px 50px -18px rgba(20, 196, 178, 0.35);
-  --shadow-gold: 0 20px 50px -18px rgba(201, 150, 44, 0.4);
-  --shadow-dark: 0 20px 45px -15px rgba(0, 0, 0, 0.55);
+  --shadow-soft: 0 10px 30px -12px rgba(18, 26, 24, 0.15);
+  --shadow-card: 0 20px 50px -18px rgba(18, 26, 24, 0.22);
+  --shadow-teal: 0 20px 50px -18px rgba(20, 130, 117, 0.35);
+  --shadow-gold: 0 20px 50px -18px rgba(201, 150, 44, 0.38);
   --font-display: 'Sora', sans-serif;
   --font-body: 'Inter', sans-serif;
   --ease: cubic-bezier(0.22, 1, 0.36, 1);
   --ease-snap: cubic-bezier(0.34, 1.56, 0.64, 1);
 }
 * { margin: 0; padding: 0; box-sizing: border-box; }
-html { scroll-behavior: smooth; }
+html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
 body {
   font-family: var(--font-body);
   background: var(--bg);
@@ -47,43 +50,43 @@ body {
   overflow-x: hidden;
   min-height: 100vh;
   -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
   background-image:
-    radial-gradient(ellipse 80% 50% at 20% 0%, rgba(14, 122, 112, 0.22), transparent 60%),
-    radial-gradient(ellipse 80% 50% at 80% 100%, rgba(201, 150, 44, 0.1), transparent 60%);
+    radial-gradient(ellipse 70% 50% at 15% 0%, rgba(20, 130, 117, 0.10), transparent 60%),
+    radial-gradient(ellipse 70% 50% at 85% 100%, rgba(201, 150, 44, 0.08), transparent 60%);
   background-attachment: fixed;
 }
-::selection { background: var(--teal-light); color: #0A0F0E; }
-::-webkit-scrollbar { width: 6px; }
-::-webkit-scrollbar-track { background: var(--bg); }
-::-webkit-scrollbar-thumb { background: var(--teal); border-radius: 3px; }
+::selection { background: var(--teal-mid); color: #fff; }
+::-webkit-scrollbar { width: 8px; }
+::-webkit-scrollbar-track { background: var(--bg-2); }
+::-webkit-scrollbar-thumb { background: var(--teal-mid); border-radius: 4px; }
+::-webkit-scrollbar-thumb:hover { background: var(--teal); }
 
-/* ===== BACKGROUND ===== */
+/* ===== CIRCUIT GRID BG ===== */
 .bg-grid {
   position: fixed; inset: 0; z-index: 0; pointer-events: none;
   background-image:
-    linear-gradient(rgba(20, 196, 178, 0.05) 1px, transparent 1px),
-    linear-gradient(90deg, rgba(20, 196, 178, 0.05) 1px, transparent 1px);
-  background-size: 60px 60px;
-  mask-image: radial-gradient(ellipse 100% 80% at 50% 50%, black, transparent 90%);
-  -webkit-mask-image: radial-gradient(ellipse 100% 80% at 50% 50%, black, transparent 90%);
-  animation: gridDrift 40s linear infinite;
+    linear-gradient(rgba(11, 94, 84, 0.075) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(11, 94, 84, 0.075) 1px, transparent 1px);
+  background-size: 56px 56px;
+  mask-image: radial-gradient(ellipse 100% 90% at 50% 40%, black, transparent 95%);
+  -webkit-mask-image: radial-gradient(ellipse 100% 90% at 50% 40%, black, transparent 95%);
+  animation: gridDrift 60s linear infinite;
 }
-@keyframes gridDrift { to { transform: translate(60px, 60px); } }
+@keyframes gridDrift { to { transform: translate(56px, 56px); } }
 .orb {
-  position: fixed; border-radius: 50%; filter: blur(100px);
-  z-index: 0; pointer-events: none; opacity: 0.25;
-  animation: orbFloat 20s ease-in-out infinite;
+  position: fixed; border-radius: 50%; filter: blur(90px);
+  z-index: 0; pointer-events: none; opacity: 0.35;
+  animation: orbFloat 22s ease-in-out infinite;
 }
-.orb-1 { width: 420px; height: 420px; background: var(--teal-light); top: -120px; right: -100px; }
-.orb-2 { width: 360px; height: 360px; background: var(--gold); bottom: -100px; left: -100px; animation-delay: -7s; opacity: 0.18; }
-.orb-3 { width: 300px; height: 300px; background: var(--teal); top: 40%; left: 30%; animation-delay: -14s; opacity: 0.12; }
+.orb-1 { width: 380px; height: 380px; background: var(--teal-mid); top: -140px; right: -120px; }
+.orb-2 { width: 340px; height: 340px; background: var(--gold); bottom: -120px; left: -100px; animation-delay: -8s; opacity: 0.22; }
 @keyframes orbFloat {
   0%, 100% { transform: translate(0, 0) scale(1); }
-  33% { transform: translate(40px, -30px) scale(1.08); }
-  66% { transform: translate(-30px, 40px) scale(0.95); }
+  50% { transform: translate(30px, -30px) scale(1.06); }
 }
 @media (prefers-reduced-motion: reduce) {
-  .bg-grid, .orb, .brand-mark::before, .visual-card { animation: none !important; }
+  .bg-grid, .orb, .brand-mark::before, .hero-visual, .orb-1, .orb-2 { animation: none !important; }
   html { scroll-behavior: auto; }
 }
 
@@ -95,16 +98,16 @@ header.topbar {
   position: fixed; top: 0; left: 0; right: 0; z-index: 100;
   padding: 14px 5%;
   display: flex; align-items: center; justify-content: space-between;
-  background: rgba(10, 15, 14, 0.62);
-  backdrop-filter: blur(24px) saturate(160%);
-  -webkit-backdrop-filter: blur(24px) saturate(160%);
+  background: rgba(246, 243, 235, 0.72);
+  backdrop-filter: blur(20px) saturate(160%);
+  -webkit-backdrop-filter: blur(20px) saturate(160%);
   border-bottom: 1px solid var(--border-soft);
   transition: all 0.4s var(--ease);
 }
 header.topbar.scrolled {
   padding: 10px 5%;
-  background: rgba(10, 15, 14, 0.88);
-  box-shadow: 0 8px 30px -12px rgba(0, 0, 0, 0.6);
+  background: rgba(246, 243, 235, 0.92);
+  box-shadow: 0 8px 30px -12px rgba(18, 26, 24, 0.18);
   border-bottom-color: var(--border);
 }
 
@@ -114,56 +117,54 @@ header.topbar.scrolled {
   cursor: pointer; user-select: none; text-decoration: none; color: inherit;
 }
 .brand-mark {
-  width: 48px; height: 48px; border-radius: 14px;
-  background: linear-gradient(135deg, rgba(14, 122, 112, 0.25), rgba(201, 150, 44, 0.1));
-  border: 1px solid var(--border);
+  width: 46px; height: 46px; border-radius: 12px;
+  background: linear-gradient(135deg, var(--teal), var(--teal-mid));
+  border: 1px solid rgba(11, 94, 84, 0.3);
   display: grid; place-items: center;
-  box-shadow: 0 0 24px var(--teal-glow), inset 0 0 12px rgba(20, 196, 178, 0.08);
+  box-shadow: 0 8px 22px -8px var(--teal-glow), inset 0 1px 0 rgba(255,255,255,0.2);
   transition: transform 0.4s var(--ease-snap), box-shadow 0.4s var(--ease);
   position: relative; overflow: hidden;
 }
 .brand-mark::before {
   content: ""; position: absolute; inset: 0;
-  background: radial-gradient(circle at 30% 30%, rgba(20, 196, 178, 0.3), transparent 60%);
-  animation: brandPulse 4s ease-in-out infinite;
+  background: radial-gradient(circle at 30% 30%, rgba(255,255,255,0.25), transparent 60%);
 }
-@keyframes brandPulse { 0%, 100% { opacity: 0.5; } 50% { opacity: 1; } }
-.brand-mark .logo-svg { width: 32px; height: 32px; position: relative; z-index: 1; }
-.brand:hover .brand-mark { transform: rotate(-8deg) scale(1.06); box-shadow: 0 0 32px var(--teal-glow); }
+.brand-mark .logo-svg { width: 30px; height: 30px; position: relative; z-index: 1; }
+.brand:hover .brand-mark { transform: rotate(-8deg) scale(1.06); box-shadow: 0 10px 28px -8px var(--teal-glow); }
 .brand-text { display: flex; flex-direction: column; line-height: 1.1; }
 .brand-name {
-  font-family: var(--font-display); font-weight: 800; font-size: 17px;
-  letter-spacing: 0.5px; color: var(--ink);
+  font-family: var(--font-display); font-weight: 800; font-size: 16.5px;
+  letter-spacing: 0.3px; color: var(--ink);
 }
-.brand-name span { color: var(--teal-light); }
+.brand-name span { color: var(--teal-mid); }
 .brand-tag {
-  font-size: 9.5px; color: var(--gold-light);
-  letter-spacing: 2px; text-transform: uppercase; font-weight: 600; margin-top: 3px;
+  font-size: 9px; color: var(--gold);
+  letter-spacing: 1.8px; text-transform: uppercase; font-weight: 700; margin-top: 3px;
 }
 
 /* ===== MENU ===== */
 .menu-wrap { position: relative; }
 .menu-btn {
-  display: flex; align-items: center; gap: 10px; cursor: pointer;
-  background: linear-gradient(135deg, var(--teal), var(--teal-dark));
-  border: 1px solid rgba(20, 196, 178, 0.4);
+  display: flex; align-items: center; gap: 9px; cursor: pointer;
+  background: linear-gradient(135deg, var(--teal), var(--teal-mid));
+  border: 1px solid rgba(11, 94, 84, 0.35);
   padding: 11px 18px; border-radius: 30px;
   font-family: var(--font-body); font-weight: 700; font-size: 13.5px; color: #fff;
   transition: transform 0.3s var(--ease), box-shadow 0.3s var(--ease);
-  box-shadow: 0 10px 26px -10px var(--teal-glow);
+  box-shadow: 0 10px 22px -10px var(--teal-glow);
 }
-.menu-btn:hover { transform: translateY(-2px); box-shadow: 0 14px 32px -8px var(--teal-glow); }
+.menu-btn:hover { transform: translateY(-2px); box-shadow: 0 14px 28px -10px var(--teal-glow); }
 .menu-btn i.grid-ic { color: #fff; font-size: 13px; }
-.menu-btn i.chev { font-size: 10px; color: rgba(255,255,255,0.8); transition: transform 0.3s var(--ease); }
+.menu-btn i.chev { font-size: 10px; color: rgba(255,255,255,0.85); transition: transform 0.3s var(--ease); }
 .menu-btn.open i.chev { transform: rotate(180deg); }
 .menu-dropdown {
   position: absolute; top: calc(100% + 14px); right: 0; min-width: 240px;
-  background: rgba(13, 20, 19, 0.96);
+  background: rgba(255, 255, 255, 0.96);
   backdrop-filter: blur(24px) saturate(160%);
   -webkit-backdrop-filter: blur(24px) saturate(160%);
   border-radius: 18px; padding: 10px;
   border: 1px solid var(--border);
-  box-shadow: 0 25px 60px -15px rgba(0, 0, 0, 0.7), 0 0 40px -20px var(--teal-glow);
+  box-shadow: 0 25px 60px -15px rgba(18, 26, 24, 0.25), 0 0 40px -20px var(--teal-glow);
   opacity: 0; visibility: hidden; transform: translateY(-10px) scale(0.97);
   transition: all 0.25s var(--ease-snap); z-index: 210;
 }
@@ -175,23 +176,23 @@ header.topbar.scrolled {
   font-family: var(--font-body); font-size: 14px; font-weight: 600; color: var(--ink-soft);
   cursor: pointer; transition: all 0.2s var(--ease);
 }
-.menu-item:hover { background: rgba(20, 196, 178, 0.1); color: var(--teal-light); transform: translateX(3px); }
-.menu-item.active { color: var(--teal-light); background: rgba(20, 196, 178, 0.08); }
+.menu-item:hover { background: rgba(20, 130, 117, 0.09); color: var(--teal-mid); transform: translateX(3px); }
+.menu-item.active { color: var(--teal-mid); background: rgba(20, 130, 117, 0.07); }
 .menu-item .ico {
-  width: 32px; height: 32px; border-radius: 9px; background: rgba(255,255,255,0.05);
+  width: 32px; height: 32px; border-radius: 9px; background: var(--bg-2);
   display: flex; align-items: center; justify-content: center; font-size: 13px;
   color: var(--ink-soft); flex: 0 0 auto; transition: all 0.2s;
 }
-.menu-item.active .ico, .menu-item:hover .ico { background: var(--teal); color: #fff; }
+.menu-item.active .ico, .menu-item:hover .ico { background: var(--teal-mid); color: #fff; }
 .menu-item.store { border-top: 1px solid var(--border-soft); margin-top: 6px; padding-top: 13px; }
-.menu-item.store .ico { background: linear-gradient(135deg, var(--gold), var(--gold-light)); color: #0A0F0E; }
-.menu-item.store:hover { color: var(--gold-light); }
-.menu-item.store:hover .ico { background: var(--gold); color: #0A0F0E; }
+.menu-item.store .ico { background: linear-gradient(135deg, var(--gold), var(--gold-light)); color: #fff; }
+.menu-item.store:hover { color: var(--gold); }
+.menu-item.store:hover .ico { background: var(--gold); color: #fff; }
 
 /* ===== VIEWS ===== */
-.view-container { flex: 1; position: relative; padding-top: 84px; }
+.view-container { flex: 1; position: relative; padding-top: 82px; }
 .view {
-  display: none; padding: 50px 5% 90px;
+  display: none; padding: 46px 5% 80px;
   max-width: 1200px; margin: 0 auto; width: 100%;
 }
 .view.active { display: block; animation: viewIn 0.7s var(--ease) both; }
@@ -204,260 +205,271 @@ header.topbar.scrolled {
 .eyebrow {
   display: inline-flex; align-items: center; gap: 8px;
   font-family: var(--font-display); font-size: 11px; font-weight: 700;
-  letter-spacing: 2.5px; text-transform: uppercase; color: var(--gold-light);
+  letter-spacing: 2.5px; text-transform: uppercase; color: var(--gold);
   padding: 7px 16px; border: 1px solid var(--border-gold); border-radius: 30px;
-  background: rgba(201, 150, 44, 0.08); margin-bottom: 22px;
+  background: rgba(201, 150, 44, 0.06); margin-bottom: 22px;
 }
 .eyebrow::before {
   content: ""; width: 6px; height: 6px; border-radius: 50%;
   background: var(--gold); box-shadow: 0 0 10px var(--gold-glow);
   animation: pulseDot 2s infinite;
 }
-@keyframes pulseDot { 0%, 100% { opacity: 1; transform: scale(1); } 50% { opacity: 0.5; transform: scale(0.7); } }
+@keyframes pulseDot { 0%, 100% { opacity: 1; transform: scale(1); } 50% { opacity: 0.55; transform: scale(0.75); } }
 .view-title {
-  font-family: var(--font-display); font-weight: 700;
-  font-size: clamp(2rem, 5vw, 3.4rem); line-height: 1.05; letter-spacing: -1px; margin-bottom: 18px;
+  font-family: var(--font-display); font-weight: 800;
+  font-size: clamp(2rem, 5vw, 3.2rem); line-height: 1.08; letter-spacing: -1px; margin-bottom: 18px;
+  color: var(--ink);
 }
-.view-sub { color: var(--muted); font-size: 1.05rem; line-height: 1.8; max-width: 640px; margin-bottom: 48px; }
-.accent-teal { color: var(--teal-light); }
-.accent-gold { color: var(--gold-light); }
+.view-sub { color: var(--muted); font-size: 1.05rem; line-height: 1.8; max-width: 640px; margin-bottom: 42px; }
+.accent-teal { color: var(--teal-mid); }
+.accent-gold { color: var(--gold); }
 
 /* ===== BUTTONS ===== */
 .btn {
   display: inline-flex; align-items: center; justify-content: center; gap: 10px;
-  font-family: var(--font-body); font-weight: 600; font-size: 14.5px;
-  padding: 14px 28px; border-radius: 14px; border: none; cursor: pointer;
+  font-family: var(--font-body); font-weight: 700; font-size: 14px;
+  padding: 14px 26px; border-radius: 14px; border: none; cursor: pointer;
   text-decoration: none; transition: transform 0.35s var(--ease-snap), box-shadow 0.35s var(--ease);
   position: relative; overflow: hidden; white-space: nowrap;
+  letter-spacing: 0.3px;
 }
 .btn-primary {
-  background: linear-gradient(135deg, var(--teal), var(--teal-dark)); color: #fff;
-  border: 1px solid rgba(20, 196, 178, 0.4);
-  box-shadow: 0 10px 30px -10px var(--teal-glow);
+  background: linear-gradient(135deg, var(--teal), var(--teal-mid)); color: #fff;
+  border: 1px solid rgba(11, 94, 84, 0.4);
+  box-shadow: 0 10px 26px -10px var(--teal-glow);
 }
-.btn-primary:hover { box-shadow: 0 18px 40px -8px var(--teal-glow); }
+.btn-primary:hover { box-shadow: 0 16px 34px -8px var(--teal-glow); transform: translateY(-2px); }
 .btn-gold {
-  background: linear-gradient(135deg, var(--gold), var(--gold-light)); color: #0A0F0E;
-  box-shadow: 0 10px 30px -10px var(--gold-glow);
+  background: linear-gradient(135deg, var(--gold), var(--gold-light)); color: #fff;
+  box-shadow: 0 10px 26px -10px var(--gold-glow);
 }
-.btn-gold:hover { box-shadow: 0 18px 40px -8px var(--gold-glow); }
+.btn-gold:hover { box-shadow: 0 16px 34px -8px var(--gold-glow); transform: translateY(-2px); }
 .btn-ghost {
   background: transparent; color: var(--ink); border: 1px solid var(--border);
 }
-.btn-ghost:hover { border-color: var(--teal-light); color: var(--teal-light); background: rgba(20, 196, 178, 0.06); }
+.btn-ghost:hover { border-color: var(--teal-mid); color: var(--teal-mid); background: rgba(20, 130, 117, 0.06); transform: translateY(-2px); }
 
 /* ===== HERO ===== */
 .hero-wrap {
-  display: grid; grid-template-columns: 1.15fr 0.85fr; gap: 60px;
-  align-items: center; min-height: calc(100vh - 200px); padding: 30px 0;
+  display: grid; grid-template-columns: 1.15fr 0.85fr; gap: 56px;
+  align-items: center; min-height: calc(100vh - 180px); padding: 20px 0;
 }
 @media (max-width: 950px) {
-  .hero-wrap { grid-template-columns: 1fr; gap: 50px; text-align: center; min-height: auto; }
+  .hero-wrap { grid-template-columns: 1fr; gap: 44px; text-align: center; min-height: auto; }
 }
 .hero-title {
-  font-family: var(--font-display); font-weight: 700;
-  font-size: clamp(2.4rem, 5.5vw, 4.2rem); line-height: 1.02;
-  letter-spacing: -1.5px; margin-bottom: 22px;
+  font-family: var(--font-display); font-weight: 800;
+  font-size: clamp(2.2rem, 5.3vw, 3.9rem); line-height: 1.05;
+  letter-spacing: -1.5px; margin-bottom: 20px; color: var(--ink);
 }
-.hero-title .line2 { display: block; margin-top: 6px; }
+.hero-title .line2 { display: block; margin-top: 4px; }
 .hero-desc {
-  color: var(--muted); font-size: 1.08rem; line-height: 1.85;
-  max-width: 560px; margin-bottom: 32px;
+  color: var(--muted); font-size: 1.05rem; line-height: 1.85;
+  max-width: 560px; margin-bottom: 30px;
 }
 @media (max-width: 950px) { .hero-desc { margin-left: auto; margin-right: auto; } }
-.hero-tags { display: flex; gap: 10px; flex-wrap: wrap; margin-bottom: 36px; }
+.hero-tags { display: flex; gap: 9px; flex-wrap: wrap; margin-bottom: 32px; }
 @media (max-width: 950px) { .hero-tags { justify-content: center; } }
 .pill {
-  font-size: 12.5px; font-weight: 600; padding: 8px 16px; border-radius: 30px;
-  letter-spacing: 0.2px; background: rgba(20, 196, 178, 0.08);
-  color: var(--teal-light); border: 1px solid var(--border);
+  font-size: 12px; font-weight: 700; padding: 8px 15px; border-radius: 30px;
+  letter-spacing: 0.3px; background: rgba(20, 130, 117, 0.08);
+  color: var(--teal-mid); border: 1px solid var(--border);
   transition: transform 0.3s var(--ease), background 0.3s; cursor: default;
 }
-.pill:hover { transform: translateY(-2px); background: rgba(20, 196, 178, 0.16); }
-.pill.gold { background: rgba(201, 150, 44, 0.08); color: var(--gold-light); border-color: var(--border-gold); }
-.pill.gold:hover { background: rgba(201, 150, 44, 0.18); }
-.hero-cta { display: flex; gap: 14px; flex-wrap: wrap; }
+.pill:hover { transform: translateY(-2px); background: rgba(20, 130, 117, 0.15); }
+.pill.gold { background: rgba(201, 150, 44, 0.08); color: var(--gold); border-color: var(--border-gold); }
+.pill.gold:hover { background: rgba(201, 150, 44, 0.16); }
+.hero-cta { display: flex; gap: 12px; flex-wrap: wrap; }
 @media (max-width: 950px) { .hero-cta { justify-content: center; } }
+
+/* ===== HERO VISUAL CARD ===== */
 .hero-visual { position: relative; display: flex; justify-content: center; align-items: center; }
 .visual-card {
   width: 100%; max-width: 380px;
-  background: linear-gradient(155deg, var(--card-2), var(--card));
-  backdrop-filter: blur(24px) saturate(160%);
-  -webkit-backdrop-filter: blur(24px) saturate(160%);
+  background: rgba(255, 255, 255, 0.72);
+  backdrop-filter: blur(22px) saturate(160%);
+  -webkit-backdrop-filter: blur(22px) saturate(160%);
   border: 1px solid var(--border); border-radius: 24px;
-  padding: 30px; position: relative;
-  box-shadow: var(--shadow-dark), 0 0 60px -20px var(--teal-glow);
-  animation: floatCard 6s ease-in-out infinite;
+  padding: 28px; position: relative;
+  box-shadow: var(--shadow-card), 0 0 60px -22px var(--teal-glow);
+  animation: floatCard 7s ease-in-out infinite;
   transition: transform 0.2s var(--ease);
 }
 @keyframes floatCard {
   0%, 100% { transform: translateY(0) rotate(-1deg); }
-  50% { transform: translateY(-14px) rotate(1deg); }
+  50% { transform: translateY(-12px) rotate(1deg); }
 }
 .visual-card::before {
   content: ""; position: absolute; inset: -1px; border-radius: 24px; padding: 1px;
-  background: linear-gradient(135deg, var(--teal-light), transparent 40%, var(--gold));
+  background: linear-gradient(135deg, var(--teal-mid), transparent 40%, var(--gold));
   -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0);
   -webkit-mask-composite: xor; mask-composite: exclude;
-  opacity: 0.6;
+  opacity: 0.7; pointer-events: none;
 }
-.card-head { display: flex; align-items: center; justify-content: space-between; margin-bottom: 22px; }
-.card-avatar {
-  width: 48px; height: 48px; border-radius: 14px;
-  background: linear-gradient(135deg, var(--teal), var(--teal-dark));
-  display: grid; place-items: center;
-  font-family: var(--font-display); font-weight: 800; color: #fff; font-size: 18px;
-  box-shadow: 0 0 20px var(--teal-glow);
+.card-head { display: flex; align-items: center; justify-content: space-between; margin-bottom: 20px; }
+.bio-avatar {
+  width: 58px; height: 58px; border-radius: 16px; overflow: hidden; position: relative;
+  background: linear-gradient(135deg, var(--teal), var(--teal-mid));
+  box-shadow: 0 8px 22px -8px var(--teal-glow);
+  flex: 0 0 auto;
+}
+.bio-avatar img {
+  width: 100%; height: 100%; object-fit: cover; object-position: center top; display: block;
+}
+.bio-fallback {
+  position: absolute; inset: 0; display: none; place-items: center;
+  font-family: var(--font-display); font-weight: 800; color: #fff; font-size: 20px;
+  background: linear-gradient(135deg, var(--teal), var(--teal-mid));
 }
 .card-status {
-  font-size: 10.5px; font-weight: 700; letter-spacing: 1.2px;
-  color: var(--teal-light); padding: 6px 12px; border-radius: 20px;
-  background: rgba(20, 196, 178, 0.1); border: 1px solid var(--border);
-  display: inline-flex; align-items: center; gap: 6px;
+  font-size: 10px; font-weight: 700; letter-spacing: 1.2px;
+  color: var(--teal-mid); padding: 6px 12px; border-radius: 20px;
+  background: rgba(20, 130, 117, 0.09); border: 1px solid var(--border);
+  display: inline-flex; align-items: center; gap: 6px; text-transform: uppercase;
 }
 .card-status::before {
   content: ""; width: 6px; height: 6px; border-radius: 50%;
-  background: var(--teal-light); box-shadow: 0 0 8px var(--teal-light);
+  background: var(--teal-mid); box-shadow: 0 0 8px var(--teal-mid);
   animation: pulseDot 1.8s infinite;
 }
-.card-title { font-family: var(--font-display); font-weight: 700; font-size: 1.25rem; margin-bottom: 4px; }
-.card-sub { color: var(--muted); font-size: 0.82rem; margin-bottom: 22px; }
-.mini-stats { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 10px; margin-bottom: 22px; }
+.card-title { font-family: var(--font-display); font-weight: 800; font-size: 1.2rem; margin-bottom: 3px; color: var(--ink); }
+.card-sub { color: var(--muted); font-size: 0.82rem; margin-bottom: 20px; }
+.mini-stats { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 9px; margin-bottom: 20px; }
 .mini-stat {
-  background: rgba(20, 196, 178, 0.05); border: 1px solid var(--border);
-  border-radius: 12px; padding: 12px 8px; text-align: center; transition: all 0.3s;
+  background: rgba(20, 130, 117, 0.05); border: 1px solid var(--border-soft);
+  border-radius: 12px; padding: 11px 6px; text-align: center; transition: all 0.3s var(--ease);
 }
-.mini-stat:hover { border-color: var(--teal-light); transform: translateY(-2px); }
-.mini-stat .num { font-family: var(--font-display); font-weight: 700; font-size: 1.05rem; color: var(--teal-light); }
-.mini-stat .lbl { font-size: 9.5px; color: var(--muted-2); letter-spacing: 1px; text-transform: uppercase; margin-top: 3px; }
-.card-bar { height: 6px; border-radius: 4px; background: rgba(255,255,255,0.06); overflow: hidden; margin-bottom: 8px; }
+.mini-stat:hover { border-color: var(--teal-mid); transform: translateY(-2px); }
+.mini-stat .num { font-family: var(--font-display); font-weight: 800; font-size: 1rem; color: var(--teal-mid); }
+.mini-stat .lbl { font-size: 9px; color: var(--muted-2); letter-spacing: 0.8px; text-transform: uppercase; margin-top: 3px; font-weight: 600; }
+.card-bar { height: 6px; border-radius: 4px; background: rgba(18, 26, 24, 0.06); overflow: hidden; margin-bottom: 8px; }
 .card-bar-fill {
   height: 100%; border-radius: 4px; width: 0;
-  background: linear-gradient(90deg, var(--teal-light), var(--gold));
+  background: linear-gradient(90deg, var(--teal-mid), var(--gold));
   animation: barFill 2.2s 1s var(--ease) forwards;
 }
 @keyframes barFill { to { width: 82%; } }
-.card-bar-label { display: flex; justify-content: space-between; font-size: 11px; color: var(--muted-2); }
+.card-bar-label { display: flex; justify-content: space-between; font-size: 11px; color: var(--muted-2); font-weight: 600; }
 
 /* ===== STORE STRIP ===== */
 .store-strip {
-  margin-top: 60px;
-  background: linear-gradient(120deg, rgba(201, 150, 44, 0.12), rgba(20, 196, 178, 0.06));
-  backdrop-filter: blur(20px) saturate(160%);
-  -webkit-backdrop-filter: blur(20px) saturate(160%);
-  border: 1px solid var(--border-gold); border-radius: 22px;
-  padding: 28px 32px; display: flex; align-items: center; justify-content: space-between;
-  gap: 24px; flex-wrap: wrap;
+  margin-top: 52px;
+  background: linear-gradient(120deg, rgba(201, 150, 44, 0.10), rgba(20, 130, 117, 0.06));
+  backdrop-filter: blur(18px) saturate(160%);
+  -webkit-backdrop-filter: blur(18px) saturate(160%);
+  border: 1px solid var(--border-gold); border-radius: 20px;
+  padding: 26px 30px; display: flex; align-items: center; justify-content: space-between;
+  gap: 22px; flex-wrap: wrap;
   position: relative; overflow: hidden;
   transition: transform 0.4s var(--ease), box-shadow 0.4s var(--ease), border-color 0.4s;
 }
-.store-strip:hover {
-  transform: translateY(-4px); box-shadow: var(--shadow-gold); border-color: var(--gold);
-}
-.store-strip::before {
-  content: ""; position: absolute; top: -50%; right: -10%; width: 300px; height: 300px;
-  background: radial-gradient(circle, var(--gold-glow), transparent 70%); pointer-events: none;
-}
+.store-strip:hover { transform: translateY(-4px); box-shadow: var(--shadow-gold); border-color: var(--gold); }
 .store-strip-text { position: relative; z-index: 1; }
-.store-strip-text h3 { font-family: var(--font-display); font-weight: 700; font-size: 1.2rem; margin-bottom: 6px; }
+.store-strip-text h3 { font-family: var(--font-display); font-weight: 800; font-size: 1.15rem; margin-bottom: 5px; color: var(--ink); }
 .store-strip-text p { color: var(--muted); font-size: 0.92rem; }
 .store-strip .btn { position: relative; z-index: 1; }
 
 /* ===== ABOUT ===== */
-.about-grid { display: grid; grid-template-columns: 1fr; gap: 28px; max-width: 760px; }
-.about-text p { color: var(--muted); font-size: 1.02rem; line-height: 1.9; margin-bottom: 18px; }
-.about-text strong { color: var(--ink); }
-.skill-cloud { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 30px; }
+.about-grid { display: grid; grid-template-columns: 1fr; gap: 26px; max-width: 780px; }
+.about-text p { color: var(--muted); font-size: 1.02rem; line-height: 1.9; margin-bottom: 16px; }
+.about-text strong { color: var(--ink); font-weight: 700; }
+.skill-cloud { display: flex; flex-wrap: wrap; gap: 9px; margin-top: 26px; }
 
 /* ===== CARD GRIDS ===== */
-.card-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(270px, 1fr)); gap: 20px; }
+.card-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(270px, 1fr)); gap: 18px; }
 .feature-card {
   background: linear-gradient(155deg, var(--card-2), var(--card));
-  backdrop-filter: blur(20px) saturate(160%);
-  -webkit-backdrop-filter: blur(20px) saturate(160%);
-  border: 1px solid var(--border-soft); border-radius: 18px; padding: 28px;
+  backdrop-filter: blur(18px) saturate(160%);
+  -webkit-backdrop-filter: blur(18px) saturate(160%);
+  border: 1px solid var(--border-soft); border-radius: 18px; padding: 26px;
   transition: transform 0.35s var(--ease), border-color 0.35s, box-shadow 0.35s;
   position: relative; overflow: hidden;
   transform-style: preserve-3d;
 }
-.feature-card:hover { border-color: var(--teal-light); box-shadow: var(--shadow-teal); }
-.feature-card .ic { font-size: 1.8rem; margin-bottom: 16px; display: inline-block; }
-.feature-card h3 {
-  font-family: var(--font-display); font-size: 1.08rem;
-  color: var(--teal-light); margin-bottom: 10px; font-weight: 600;
+.feature-card:hover { border-color: var(--teal-mid); box-shadow: var(--shadow-teal); }
+.feature-card .ic {
+  font-size: 1.6rem; margin-bottom: 14px; display: inline-flex;
+  width: 44px; height: 44px; border-radius: 12px;
+  align-items: center; justify-content: center;
+  background: rgba(20, 130, 117, 0.09); color: var(--teal-mid);
 }
-.feature-card p { color: var(--muted); font-size: 0.9rem; line-height: 1.75; }
+.feature-card h3 {
+  font-family: var(--font-display); font-size: 1.05rem;
+  color: var(--teal); margin-bottom: 9px; font-weight: 700;
+}
+.feature-card p { color: var(--muted); font-size: 0.9rem; line-height: 1.72; }
 
 .product-card { border-color: var(--border-gold); display: flex; flex-direction: column; }
 .product-card:hover { border-color: var(--gold); box-shadow: var(--shadow-gold); }
 .product-badge {
   display: inline-block; background: linear-gradient(135deg, var(--gold), var(--gold-light));
-  color: #0A0F0E; font-size: 10px; font-weight: 800; padding: 5px 13px;
-  border-radius: 20px; margin-bottom: 14px; text-transform: uppercase;
-  letter-spacing: 0.5px; width: fit-content;
+  color: #fff; font-size: 10px; font-weight: 800; padding: 5px 12px;
+  border-radius: 20px; margin-bottom: 12px; text-transform: uppercase;
+  letter-spacing: 0.6px; width: fit-content;
 }
-.product-card h3 { color: var(--ink); font-family: var(--font-display); font-size: 1.12rem; margin-bottom: 10px; }
-.product-card p { color: var(--muted); font-size: 0.92rem; line-height: 1.7; margin-bottom: 20px; flex-grow: 1; }
+.product-card h3 { color: var(--ink); font-family: var(--font-display); font-size: 1.08rem; margin-bottom: 8px; }
+.product-card p { color: var(--muted); font-size: 0.9rem; line-height: 1.7; margin-bottom: 18px; flex-grow: 1; }
 .product-link {
   display: inline-flex; align-items: center; gap: 8px;
-  color: var(--gold-light); font-weight: 700; font-size: 13.5px; text-decoration: none;
+  color: var(--gold); font-weight: 700; font-size: 13px; text-decoration: none;
   transition: gap 0.25s var(--ease);
 }
 .product-link:hover { gap: 12px; }
 
 .project-feature { max-width: 440px; margin: 0 auto; }
 .project-top {
-  height: 130px; border-radius: 12px;
-  background: linear-gradient(135deg, rgba(20, 196, 178, 0.15), rgba(201, 150, 44, 0.1));
-  display: flex; align-items: center; justify-content: center; font-size: 2.8rem; margin-bottom: 20px;
+  height: 120px; border-radius: 12px;
+  background: linear-gradient(135deg, rgba(20, 130, 117, 0.14), rgba(201, 150, 44, 0.1));
+  display: flex; align-items: center; justify-content: center;
+  font-size: 2.4rem; margin-bottom: 18px;
 }
 .project-badge {
-  display: inline-block; background: rgba(20, 196, 178, 0.12); color: var(--teal-light);
-  border: 1px solid var(--border); font-size: 10.5px; font-weight: 700;
-  padding: 5px 13px; border-radius: 20px; margin-bottom: 14px;
-  text-transform: uppercase; letter-spacing: 0.5px;
+  display: inline-block; background: rgba(20, 130, 117, 0.1); color: var(--teal-mid);
+  border: 1px solid var(--border); font-size: 10px; font-weight: 800;
+  padding: 5px 12px; border-radius: 20px; margin-bottom: 12px;
+  text-transform: uppercase; letter-spacing: 0.6px;
 }
 
 /* ===== CONTACT ===== */
-.contact-cards { display: flex; flex-direction: column; gap: 14px; max-width: 620px; margin-bottom: 32px; }
+.contact-cards { display: flex; flex-direction: column; gap: 12px; max-width: 620px; margin-bottom: 28px; }
 .contact-card {
-  display: flex; align-items: center; gap: 16px;
+  display: flex; align-items: center; gap: 15px;
   background: linear-gradient(155deg, var(--card-2), var(--card));
-  backdrop-filter: blur(20px) saturate(160%);
-  -webkit-backdrop-filter: blur(20px) saturate(160%);
+  backdrop-filter: blur(18px) saturate(160%);
+  -webkit-backdrop-filter: blur(18px) saturate(160%);
   border: 1px solid var(--border-soft); border-radius: 16px;
-  padding: 18px 20px; text-decoration: none; color: inherit;
+  padding: 16px 18px; text-decoration: none; color: inherit;
   transition: transform 0.35s var(--ease), border-color 0.35s, box-shadow 0.35s;
-  position: relative; overflow: hidden;
+  position: relative;
 }
-.contact-card:hover { transform: translateY(-3px); border-color: var(--teal-light); box-shadow: var(--shadow-teal); }
+.contact-card:hover { transform: translateY(-3px); border-color: var(--teal-mid); box-shadow: var(--shadow-teal); }
 .contact-ic {
-  width: 48px; height: 48px; border-radius: 12px;
-  display: grid; place-items: center; font-size: 22px; flex: 0 0 auto;
+  width: 46px; height: 46px; border-radius: 12px;
+  display: grid; place-items: center; font-size: 21px; flex: 0 0 auto;
   transition: transform 0.3s var(--ease-snap);
 }
 .contact-card:hover .contact-ic { transform: scale(1.08) rotate(-4deg); }
-.contact-ic.wa { background: rgba(37, 211, 102, 0.15); color: #25D366; }
-.contact-ic.tg { background: rgba(41, 169, 224, 0.15); color: #29A9E0; }
-.contact-ic.gm { background: rgba(234, 67, 53, 0.15); color: #EA4335; }
+.contact-ic.wa { background: rgba(37, 211, 102, 0.14); color: #25D366; }
+.contact-ic.tg { background: rgba(41, 169, 224, 0.14); color: #29A9E0; }
+.contact-ic.gm { background: rgba(234, 67, 53, 0.14); color: #EA4335; }
 .contact-info { flex: 1; min-width: 0; }
-.contact-info h4 { font-family: var(--font-display); font-size: 1rem; font-weight: 700; margin-bottom: 3px; }
+.contact-info h4 { font-family: var(--font-display); font-size: 0.98rem; font-weight: 700; margin-bottom: 2px; color: var(--ink); }
 .contact-info p { color: var(--muted); font-size: 0.85rem; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
-.contact-arrow { color: var(--muted-2); font-size: 13px; transition: color 0.3s, transform 0.3s; }
-.contact-card:hover .contact-arrow { color: var(--teal-light); transform: translate(2px, -2px); }
+.contact-arrow { color: var(--muted-2); font-size: 12px; transition: color 0.3s, transform 0.3s; }
+.contact-card:hover .contact-arrow { color: var(--teal-mid); transform: translate(2px, -2px); }
 .copy-btn {
   width: 38px; height: 38px; border-radius: 10px;
-  background: rgba(20, 196, 178, 0.1); border: 1px solid var(--border);
-  color: var(--teal-light); cursor: pointer; font-size: 13px;
+  background: rgba(20, 130, 117, 0.08); border: 1px solid var(--border);
+  color: var(--teal-mid); cursor: pointer; font-size: 13px;
   display: grid; place-items: center; flex: 0 0 auto;
   transition: all 0.25s var(--ease);
 }
-.copy-btn:hover { background: var(--teal); color: #fff; border-color: var(--teal-light); transform: scale(1.06); }
+.copy-btn:hover { background: var(--teal-mid); color: #fff; border-color: var(--teal-mid); transform: scale(1.06); }
 .copy-btn:active { transform: scale(0.94); }
-.contact-cta-row { display: flex; gap: 12px; flex-wrap: wrap; max-width: 620px; }
+.contact-cta-row { display: flex; gap: 11px; flex-wrap: wrap; max-width: 620px; }
 
 /* ===== REVEAL ===== */
-.reveal { opacity: 0; transform: translateY(24px); transition: opacity 0.7s var(--ease), transform 0.7s var(--ease); }
+.reveal { opacity: 0; transform: translateY(22px); transition: opacity 0.7s var(--ease), transform 0.7s var(--ease); }
 .reveal.revealed { opacity: 1; transform: none; }
 @media (prefers-reduced-motion: reduce) {
   .reveal { opacity: 1 !important; transform: none !important; }
@@ -465,134 +477,110 @@ header.topbar.scrolled {
 
 /* ===== TOAST ===== */
 .toast {
-  position: fixed; bottom: 28px; left: 50%; transform: translateX(-50%) translateY(120%);
-  background: rgba(13, 20, 19, 0.96);
+  position: fixed; bottom: 26px; left: 50%; transform: translateX(-50%) translateY(120%);
+  background: rgba(18, 26, 24, 0.94);
   backdrop-filter: blur(20px) saturate(160%);
   -webkit-backdrop-filter: blur(20px) saturate(160%);
-  border: 1px solid var(--teal-light);
-  color: var(--ink); padding: 13px 22px; border-radius: 30px;
+  border: 1px solid var(--teal-mid);
+  color: #fff; padding: 12px 22px; border-radius: 30px;
   display: flex; align-items: center; gap: 10px;
   font-size: 14px; font-weight: 600;
-  box-shadow: 0 20px 50px -12px rgba(0,0,0,0.7), 0 0 30px -8px var(--teal-glow);
+  box-shadow: 0 20px 50px -12px rgba(0,0,0,0.4), 0 0 30px -8px var(--teal-glow);
   z-index: 999; transition: transform 0.5s var(--ease-snap);
   pointer-events: none;
 }
 .toast.show { transform: translateX(-50%) translateY(0); }
 .toast i { color: var(--teal-light); font-size: 15px; }
 
-/* ===== FOOTER ===== */
+/* ===== SINGLE-BAR FOOTER ===== */
 .site-footer {
   position: relative;
-  margin-top: 40px;
-  background: linear-gradient(180deg, rgba(13, 20, 19, 0.4), rgba(10, 15, 14, 0.92));
+  margin-top: 30px;
+  background: rgba(246, 243, 235, 0.7);
   backdrop-filter: blur(20px) saturate(160%);
   -webkit-backdrop-filter: blur(20px) saturate(160%);
   border-top: 1px solid var(--border-soft);
-  padding: 60px 5% 0;
-  overflow: hidden;
+  padding: 22px 5%;
 }
 .site-footer::before {
-  content: ""; position: absolute; top: 0; left: 10%; right: 10%; height: 1px;
-  background: linear-gradient(90deg, transparent, var(--teal-light), var(--gold), transparent);
-  opacity: 0.65;
+  content: ""; position: absolute; top: 0; left: 15%; right: 15%; height: 1px;
+  background: linear-gradient(90deg, transparent, var(--teal-mid), var(--gold), transparent);
+  opacity: 0.55;
 }
-.site-footer::after {
-  content: ""; position: absolute; top: -200px; left: 50%; transform: translateX(-50%);
-  width: 600px; height: 400px;
-  background: radial-gradient(ellipse, rgba(20, 196, 178, 0.12), transparent 70%);
-  pointer-events: none;
-}
-.footer-inner { max-width: 1200px; margin: 0 auto; position: relative; z-index: 1; }
-.footer-grid {
-  display: grid; grid-template-columns: 1.5fr 1fr 1fr 1.2fr;
-  gap: 40px; padding-bottom: 50px;
-}
-@media (max-width: 900px) { .footer-grid { grid-template-columns: 1fr 1fr; gap: 36px; } }
-@media (max-width: 520px) { .footer-grid { grid-template-columns: 1fr; gap: 32px; text-align: center; } }
-.footer-col h5 {
-  font-family: var(--font-display); font-size: 11px; font-weight: 700;
-  letter-spacing: 2.5px; text-transform: uppercase; color: var(--gold-light);
-  margin-bottom: 18px;
-}
-.footer-brand-text {
-  color: var(--muted); font-size: 0.92rem; line-height: 1.7;
-  margin: 14px 0 20px; max-width: 300px;
-}
-@media (max-width: 520px) { .footer-brand-text { margin-left: auto; margin-right: auto; } }
-.footer-socials { display: flex; gap: 10px; flex-wrap: wrap; }
-@media (max-width: 520px) { .footer-socials { justify-content: center; } }
-.footer-social {
-  width: 40px; height: 40px; border-radius: 11px;
-  background: rgba(255,255,255,0.04);
-  border: 1px solid var(--border-soft);
-  display: grid; place-items: center;
-  color: var(--ink-soft); font-size: 15px; text-decoration: none;
-  transition: transform 0.3s var(--ease-snap), background 0.3s, border-color 0.3s, color 0.3s, box-shadow 0.3s;
-}
-.footer-social:hover { transform: translateY(-3px); }
-.footer-social.wa:hover { background: rgba(37, 211, 102, 0.15); border-color: #25D366; color: #25D366; box-shadow: 0 8px 20px -8px rgba(37,211,102,0.5); }
-.footer-social.tg:hover { background: rgba(41, 169, 224, 0.15); border-color: #29A9E0; color: #29A9E0; box-shadow: 0 8px 20px -8px rgba(41,169,224,0.5); }
-.footer-social.gm:hover { background: rgba(234, 67, 53, 0.15); border-color: #EA4335; color: #EA4335; box-shadow: 0 8px 20px -8px rgba(234,67,53,0.5); }
-.footer-social.sl:hover { background: rgba(201, 150, 44, 0.15); border-color: var(--gold); color: var(--gold-light); box-shadow: 0 8px 20px -8px var(--gold-glow); }
-.footer-links { display: flex; flex-direction: column; gap: 10px; }
-.footer-link {
-  color: var(--muted); font-size: 0.92rem; text-decoration: none;
-  display: inline-flex; align-items: center; gap: 6px;
-  width: fit-content; cursor: pointer;
-  transition: color 0.25s;
-}
-@media (max-width: 520px) { .footer-link { margin: 0 auto; } }
-.footer-link:hover { color: var(--teal-light); }
-.footer-contact-item {
-  display: flex; align-items: flex-start; gap: 10px;
-  color: var(--muted); font-size: 0.88rem; margin-bottom: 14px; line-height: 1.5;
-}
-@media (max-width: 520px) { .footer-contact-item { justify-content: center; text-align: left; max-width: 280px; margin-left: auto; margin-right: auto; } }
-.footer-contact-item i { color: var(--teal-light); font-size: 13px; margin-top: 3px; flex: 0 0 auto; }
-.footer-contact-item a { color: var(--muted); text-decoration: none; transition: color 0.25s; word-break: break-word; }
-.footer-contact-item a:hover { color: var(--teal-light); }
-.footer-bottom {
-  border-top: 1px solid var(--border-soft); padding: 22px 0;
+.footer-bar {
+  max-width: 1200px; margin: 0 auto;
   display: flex; align-items: center; justify-content: space-between;
-  gap: 14px; flex-wrap: wrap; position: relative; z-index: 1;
+  gap: 20px; flex-wrap: wrap;
 }
-@media (max-width: 520px) { .footer-bottom { flex-direction: column; text-align: center; } }
-.footer-copy { color: var(--muted-2); font-size: 0.82rem; }
-.footer-copy strong { color: var(--ink-soft); font-weight: 600; }
+.footer-copy {
+  color: var(--muted); font-size: 0.82rem; font-weight: 500;
+  order: 1; flex: 1 1 auto; min-width: 200px;
+}
+.footer-copy strong { color: var(--ink-soft); font-weight: 700; }
 .footer-tagline {
-  color: var(--muted-2); font-size: 0.82rem;
-  display: inline-flex; align-items: center; gap: 6px;
+  color: var(--gold); font-size: 0.82rem; font-weight: 700;
+  letter-spacing: 0.3px;
+  display: inline-flex; align-items: center; gap: 7px;
+  order: 2; flex: 0 0 auto;
 }
 .footer-tagline .dot {
   width: 6px; height: 6px; border-radius: 50%;
-  background: var(--teal-light); box-shadow: 0 0 8px var(--teal-light);
+  background: var(--teal-mid); box-shadow: 0 0 8px var(--teal-mid);
   animation: pulseDot 2s infinite;
+}
+.footer-socials {
+  display: flex; align-items: center; gap: 8px; flex-wrap: wrap;
+  order: 3; flex: 0 0 auto;
+}
+.footer-social {
+  width: 34px; height: 34px; border-radius: 9px;
+  background: rgba(18, 26, 24, 0.045);
+  border: 1px solid var(--border-soft);
+  display: grid; place-items: center;
+  color: var(--ink-soft); font-size: 14px; text-decoration: none;
+  transition: transform 0.3s var(--ease-snap), background 0.3s, border-color 0.3s, color 0.3s, box-shadow 0.3s;
+}
+.footer-social:hover { transform: translateY(-2px); }
+.footer-social.yt:hover { background: rgba(255, 0, 0, 0.1); border-color: #FF0000; color: #FF0000; }
+.footer-social.ig:hover { background: rgba(225, 48, 108, 0.1); border-color: #E1306C; color: #E1306C; }
+.footer-social.th:hover { background: rgba(0, 0, 0, 0.09); border-color: #000000; color: #000000; }
+.footer-social.fb:hover { background: rgba(24, 119, 242, 0.1); border-color: #1877F2; color: #1877F2; }
+.footer-social.tt:hover { background: rgba(0, 0, 0, 0.09); border-color: #000000; color: #000000; }
+.footer-social.tg:hover { background: rgba(41, 169, 224, 0.1); border-color: #29A9E0; color: #29A9E0; }
+.footer-social.wa:hover { background: rgba(37, 211, 102, 0.1); border-color: #25D366; color: #25D366; }
+.footer-social.gm:hover { background: rgba(234, 67, 53, 0.1); border-color: #EA4335; color: #EA4335; }
+
+@media (max-width: 720px) {
+  .footer-bar { flex-direction: column; text-align: center; gap: 14px; }
+  .footer-copy, .footer-tagline, .footer-socials { order: initial; flex: 0 0 auto; }
+  .footer-socials { justify-content: center; }
 }
 
 /* ===== BACK TO TOP ===== */
 .back-top {
   position: fixed; bottom: 22px; right: 22px; z-index: 90;
-  width: 44px; height: 44px; border-radius: 12px;
-  background: linear-gradient(135deg, var(--teal), var(--teal-dark));
-  border: 1px solid rgba(20, 196, 178, 0.4);
-  color: #fff; font-size: 15px; cursor: pointer;
+  width: 42px; height: 42px; border-radius: 12px;
+  background: linear-gradient(135deg, var(--teal), var(--teal-mid));
+  border: 1px solid rgba(11, 94, 84, 0.4);
+  color: #fff; font-size: 14px; cursor: pointer;
   display: grid; place-items: center;
-  box-shadow: 0 10px 26px -10px var(--teal-glow);
+  box-shadow: 0 10px 24px -10px var(--teal-glow);
   opacity: 0; visibility: hidden; transform: translateY(10px);
   transition: opacity 0.3s, transform 0.3s, visibility 0.3s, box-shadow 0.3s;
 }
 .back-top.visible { opacity: 1; visibility: visible; transform: translateY(0); }
-.back-top:hover { box-shadow: 0 14px 32px -8px var(--teal-glow); transform: translateY(-2px); }
+.back-top:hover { box-shadow: 0 14px 30px -8px var(--teal-glow); transform: translateY(-2px); }
 
 /* ===== MOBILE POLISH ===== */
 @media (max-width: 500px) {
-  .brand-name { font-size: 15.5px; }
-  .brand-tag { font-size: 9px; }
-  .brand-mark { width: 42px; height: 42px; }
-  .brand-mark .logo-svg { width: 28px; height: 28px; }
+  .brand-name { font-size: 15px; }
+  .brand-tag { font-size: 8.5px; letter-spacing: 1.5px; }
+  .brand-mark { width: 40px; height: 40px; }
+  .brand-mark .logo-svg { width: 26px; height: 26px; }
   .menu-btn { padding: 10px 14px; font-size: 13px; }
   .menu-btn span { display: none; }
   .contact-info p { font-size: 0.78rem; }
+  .view { padding: 36px 5% 60px; }
 }
 </style>
 </head>
@@ -601,36 +589,34 @@ header.topbar.scrolled {
 <div class="bg-grid"></div>
 <div class="orb orb-1"></div>
 <div class="orb orb-2"></div>
-<div class="orb orb-3"></div>
 
 <div class="app">
 
+  <!-- ===== TOPBAR ===== -->
   <header class="topbar" id="topbar">
     <a class="brand" href="#" onclick="showView('home'); return false;">
       <div class="brand-mark">
-        <!-- 🔁 SWAP THIS SVG BLOCK WITH YOUR REAL LOGO WHEN YOU SEND IT -->
         <svg class="logo-svg" viewBox="0 0 48 48" aria-hidden="true">
           <defs>
             <linearGradient id="logoGrad" x1="0%" y1="100%" x2="100%" y2="0%">
-              <stop offset="0%" stop-color="#0E7A70"/>
-              <stop offset="55%" stop-color="#14C4B2"/>
-              <stop offset="100%" stop-color="#C9962C"/>
+              <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.9"/>
+              <stop offset="100%" stop-color="#FFFFFF" stop-opacity="1"/>
             </linearGradient>
           </defs>
           <path d="M24 3 L42 13 L42 35 L24 45 L6 35 L6 13 Z" fill="none" stroke="url(#logoGrad)" stroke-width="1.8" stroke-linejoin="round"/>
           <path d="M16 30 L24 22 L32 30" stroke="url(#logoGrad)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
           <path d="M16 23 L24 15 L32 23" stroke="url(#logoGrad)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" fill="none" opacity="0.65"/>
-          <circle cx="24" cy="37" r="1.8" fill="#C9962C"/>
+          <circle cx="24" cy="37" r="1.8" fill="#D8A848"/>
         </svg>
       </div>
       <div class="brand-text">
-        <span class="brand-name">EET<span>.DEV</span></span>
-        <span class="brand-tag">Mohammed Jamiu</span>
+        <span class="brand-name">MJ Build<span>.io</span></span>
+        <span class="brand-tag">AI • Systems • Builds</span>
       </div>
     </a>
 
     <div class="menu-wrap">
-      <button class="menu-btn" id="menuBtn" onclick="toggleMenu()" aria-haspopup="true" aria-expanded="false">
+      <button class="menu-btn" id="menuBtn" onclick="toggleMenu()" aria-haspopup="true" aria-expanded="false" aria-label="Open menu">
         <i class="fas fa-grip grid-ic"></i>
         <span>Menu</span>
         <i class="fas fa-chevron-down chev"></i>
@@ -661,49 +647,56 @@ header.topbar.scrolled {
     </div>
   </header>
 
+  <!-- ===== MAIN ===== -->
   <main class="view-container">
 
+    <!-- HOME / HERO -->
     <section id="view-home" class="view active">
       <div class="hero-wrap">
         <div class="hero-content">
-          <span class="eyebrow reveal">EET • BUILT TO SHIP</span>
+          <span class="eyebrow reveal">MJ Build.io • Borderless Tech Agency</span>
           <h1 class="hero-title reveal">
-            I build. I sell.<br>
-            <span class="line2"><span class="accent-teal">I trade.</span></span>
+            Intelligent AI Systems<br>
+            <span class="line2"><span class="accent-teal">&amp; Custom Web Solutions</span></span>
           </h1>
           <p class="hero-desc reveal">
-            AI Automation Specialist &amp; Web Developer building practical digital systems for founders and small businesses — from landing pages to full AI workflows.
+            For builders, founders, and growing businesses worldwide. I design and ship digital systems — from AI automations to conversion-ready websites — that turn ideas into operations.
           </p>
           <div class="hero-tags reveal">
             <span class="pill">AI Automation</span>
             <span class="pill">Web Development</span>
-            <span class="pill gold">Forex Trading</span>
+            <span class="pill">Copywriting</span>
+            <span class="pill gold">SEO</span>
             <span class="pill gold">Digital Products</span>
           </div>
           <div class="hero-cta reveal">
-            <a href="#" onclick="showView('contact'); return false;" class="btn btn-primary magnetic">
-              <i class="fas fa-paper-plane"></i> Hire Me
+            <a href="https://wa.me/2347060480170?text=Hi%20MJ%2C%20I%27d%20like%20to%20book%20a%20free%20audit%20of%20my%20project." target="_blank" rel="noopener" class="btn btn-primary magnetic">
+              <i class="fas fa-calendar-check"></i> BOOK A FREE AUDIT
             </a>
-            <a href="https://selar.com/m/mj-build" target="_blank" rel="noopener" class="btn btn-gold magnetic">
-              <i class="fas fa-store"></i> Visit Store
+            <a href="#" onclick="showView('contact'); return false;" class="btn btn-ghost magnetic">
+              <i class="fas fa-paper-plane"></i> MESSAGE ME
             </a>
           </div>
         </div>
+
         <div class="hero-visual reveal">
           <div class="visual-card tilt">
             <div class="card-head">
-              <div class="card-avatar">MJ</div>
+              <div class="bio-avatar">
+                <img src="mj-bio.jpg" alt="Mohammed Jamiu — Founder of MJ Build.io" onerror="this.style.display='none'; this.nextElementSibling.style.display='grid';">
+                <div class="bio-fallback">MJ</div>
+              </div>
               <span class="card-status">Available</span>
             </div>
             <div class="card-title">Mohammed Jamiu</div>
-            <div class="card-sub">Founder • EET.DEV</div>
+            <div class="card-sub">Founder • System Builder</div>
             <div class="mini-stats">
-              <div class="mini-stat"><div class="num">3</div><div class="lbl">Pillars</div></div>
-              <div class="mini-stat"><div class="num">10+</div><div class="lbl">Skills</div></div>
+              <div class="mini-stat"><div class="num">6</div><div class="lbl">Services</div></div>
               <div class="mini-stat"><div class="num">24/7</div><div class="lbl">Building</div></div>
+              <div class="mini-stat"><div class="num">∞</div><div class="lbl">Reach</div></div>
             </div>
             <div class="card-bar"><div class="card-bar-fill"></div></div>
-            <div class="card-bar-label"><span>Project capacity</span><span>82%</span></div>
+            <div class="card-bar-label"><span>Live project capacity</span><span>82%</span></div>
           </div>
         </div>
       </div>
@@ -719,15 +712,16 @@ header.topbar.scrolled {
       </div>
     </section>
 
+    <!-- ABOUT -->
     <section id="view-about" class="view">
       <span class="eyebrow reveal">About</span>
-      <h1 class="view-title reveal">The story <span class="accent-teal">behind EET.</span></h1>
-      <p class="view-sub reveal">Self-taught builder from Ilorin, Nigeria. Founder of EET — Entrepreneur, E-commerce, Trading.</p>
+      <h1 class="view-title reveal">The story <span class="accent-teal">behind MJ Build.io.</span></h1>
+      <p class="view-sub reveal">A borderless tech agency built by a systems-first founder.</p>
       <div class="about-grid">
         <div class="about-text">
-          <p class="reveal">I'm <strong>Mohammed Jamiu</strong>, an AI Automation Specialist and Web Developer. I build practical digital systems for founders, students, and small businesses — websites, landing pages, and AI workflows that actually ship.</p>
-          <p class="reveal">EET is built on three pillars: <strong>Entrepreneurship</strong> (client work), <strong>E-commerce</strong> (digital products), and <strong>Trading</strong> (forex). Each pillar funds and feeds the next.</p>
-          <p class="reveal">My philosophy is simple: <strong>I build. I sell. I trade.</strong> No waiting for permission, no waiting for perfect conditions.</p>
+          <p class="reveal">I'm <strong>Mohammed Jamiu</strong>, founder of MJ Build.io — an AI Automation Specialist and System Builder working with founders, investors, business owners, and career builders worldwide.</p>
+          <p class="reveal">My focus is simple: <strong>build systems that actually run</strong>. Websites that convert, AI workflows that save hours, and copy that closes — delivered fast, shipped clean.</p>
+          <p class="reveal">MJ Build.io serves clients across borders. <strong>No local-only limits.</strong> If you're building something real, we can work together.</p>
         </div>
       </div>
       <div class="skill-cloud reveal">
@@ -737,54 +731,56 @@ header.topbar.scrolled {
         <span class="pill">SEO</span>
         <span class="pill">Copywriting</span>
         <span class="pill">Resume Writing</span>
-        <span class="pill gold">Forex / SMC</span>
         <span class="pill gold">Flutter</span>
         <span class="pill gold">FastAPI</span>
+        <span class="pill gold">System Design</span>
       </div>
     </section>
 
+    <!-- SERVICES -->
     <section id="view-services" class="view">
       <span class="eyebrow reveal">Services</span>
-      <h1 class="view-title reveal">What I <span class="accent-gold">deliver.</span></h1>
-      <p class="view-sub reveal">Practical, execution-ready services for founders and small businesses.</p>
+      <h1 class="view-title reveal">What MJ Build.io <span class="accent-gold">delivers.</span></h1>
+      <p class="view-sub reveal">Execution-ready services for founders and growing businesses.</p>
       <div class="card-grid">
         <div class="feature-card reveal tilt">
-          <div class="ic">🌐</div>
-          <h3>Web Development</h3>
-          <p>Fast, mobile-first websites and landing pages built to convert.</p>
-        </div>
-        <div class="feature-card reveal tilt">
-          <div class="ic">🤖</div>
-          <h3>AI Automation</h3>
-          <p>Custom workflows that save hours — lead capture, follow-ups, and content pipelines.</p>
-        </div>
-        <div class="feature-card reveal tilt">
-          <div class="ic">✍️</div>
+          <div class="ic"><i class="fas fa-pen-nib"></i></div>
           <h3>Copywriting</h3>
-          <p>Clear, persuasive copy for landing pages, ads, and cold outreach.</p>
+          <p>Landing pages, ads, and cold outreach copy that converts — clear, persuasive, human.</p>
         </div>
         <div class="feature-card reveal tilt">
-          <div class="ic">📄</div>
+          <div class="ic"><i class="fas fa-file-alt"></i></div>
           <h3>Resume Writing</h3>
-          <p>ATS-friendly resumes that get you shortlisted, not skipped.</p>
+          <p>ATS-optimized resumes and LinkedIn profiles that get you shortlisted, not skipped.</p>
         </div>
         <div class="feature-card reveal tilt">
-          <div class="ic">📈</div>
+          <div class="ic"><i class="fas fa-code"></i></div>
+          <h3>Web Development</h3>
+          <p>Fast, mobile-first websites and landing pages built to convert and scale.</p>
+        </div>
+        <div class="feature-card reveal tilt">
+          <div class="ic"><i class="fas fa-chart-line"></i></div>
           <h3>SEO</h3>
           <p>On-page SEO, keyword research, and technical fixes that move rankings.</p>
         </div>
         <div class="feature-card reveal tilt">
-          <div class="ic">💹</div>
-          <h3>Trading Education</h3>
-          <p>SMC-based structure, entry framework, and risk management — for EUR/USD &amp; GBP/USD.</p>
+          <div class="ic"><i class="fas fa-box-open"></i></div>
+          <h3>Digital Products</h3>
+          <p>Playbooks, templates, and toolkits built once and sold forever on Selar.</p>
+        </div>
+        <div class="feature-card reveal tilt">
+          <div class="ic"><i class="fas fa-robot"></i></div>
+          <h3>AI Automation</h3>
+          <p>Custom workflows that save hours — lead capture, follow-ups, content pipelines.</p>
         </div>
       </div>
     </section>
 
+    <!-- PRODUCTS -->
     <section id="view-products" class="view">
       <span class="eyebrow reveal">Products</span>
-      <h1 class="view-title reveal">Digital products, <span class="accent-gold">built to ship.</span></h1>
-      <p class="view-sub reveal">Playbooks, templates, and AI workflows — everything you need to execute faster.</p>
+      <h1 class="view-title reveal">Digital assets, <span class="accent-gold">built to ship.</span></h1>
+      <p class="view-sub reveal">Playbooks, kits, and AI workflows — everything you need to execute faster.</p>
       <div class="card-grid">
         <div class="feature-card product-card reveal tilt">
           <span class="product-badge">Coming Soon</span>
@@ -794,8 +790,8 @@ header.topbar.scrolled {
         </div>
         <div class="feature-card product-card reveal tilt">
           <span class="product-badge">Available</span>
-          <h3>Trading Journal Template</h3>
-          <p>SMC-focused trade journal to track your setups, risk, and results.</p>
+          <h3>ATS Resume &amp; LinkedIn Optimization Kit</h3>
+          <p>Templates and frameworks to pass the ATS and land more interviews.</p>
           <a href="https://selar.com/m/mj-build" target="_blank" rel="noopener" class="product-link">View on Selar <i class="fas fa-arrow-right"></i></a>
         </div>
         <div class="feature-card product-card reveal tilt">
@@ -807,6 +803,7 @@ header.topbar.scrolled {
       </div>
     </section>
 
+    <!-- PROJECTS -->
     <section id="view-projects" class="view">
       <span class="eyebrow reveal">Projects</span>
       <h1 class="view-title reveal">Things I've <span class="accent-teal">built.</span></h1>
@@ -821,22 +818,23 @@ header.topbar.scrolled {
         <div class="feature-card project-feature reveal tilt">
           <div class="project-top">🌐</div>
           <span class="project-badge">Live</span>
-          <h3>EET.DEV Portfolio</h3>
-          <p>My personal site — built to convert visitors into clients and product buyers.</p>
+          <h3>MJ Build.io</h3>
+          <p>This site — a borderless portfolio built to convert visitors into clients and product buyers.</p>
         </div>
         <div class="feature-card project-feature reveal tilt">
           <div class="project-top">📊</div>
           <span class="project-badge">Live</span>
-          <h3>EET Selar Store</h3>
+          <h3>Selar Store</h3>
           <p>Digital products hub — playbooks, templates, and AI workflows.</p>
         </div>
       </div>
     </section>
 
+    <!-- CONTACT -->
     <section id="view-contact" class="view">
       <span class="eyebrow reveal">Contact</span>
       <h1 class="view-title reveal">Let's <span class="accent-gold">build.</span></h1>
-      <p class="view-sub reveal">Direct lines. Pick the one you prefer.</p>
+      <p class="view-sub reveal">Direct lines. Pick the one you prefer — I reply fast.</p>
 
       <div class="contact-cards">
         <a href="https://wa.me/2347060480170" target="_blank" rel="noopener" class="contact-card reveal">
@@ -847,11 +845,11 @@ header.topbar.scrolled {
           </div>
           <i class="fas fa-arrow-up-right-from-square contact-arrow"></i>
         </a>
-        <a href="https://t.me/mj_tech_hustler" target="_blank" rel="noopener" class="contact-card reveal">
+        <a href="https://t.me/globalhustler" target="_blank" rel="noopener" class="contact-card reveal">
           <div class="contact-ic tg"><i class="fab fa-telegram"></i></div>
           <div class="contact-info">
             <h4>Telegram</h4>
-            <p>@mj_tech_hustler</p>
+            <p>@globalhustler</p>
           </div>
           <i class="fas fa-arrow-up-right-from-square contact-arrow"></i>
         </a>
@@ -859,7 +857,7 @@ header.topbar.scrolled {
           <div class="contact-ic gm"><i class="fas fa-envelope"></i></div>
           <div class="contact-info">
             <h4>Gmail</h4>
-            <p>mohammedjamiu.Pro29@gmail.com</p>
+            <p>mohammedjamiu.pro29@gmail.com</p>
           </div>
           <button class="copy-btn" onclick="copyEmail(event)" aria-label="Copy email">
             <i class="fas fa-copy"></i>
@@ -868,110 +866,44 @@ header.topbar.scrolled {
       </div>
 
       <div class="contact-cta-row reveal">
-        <a href="mailto:mohammedjamiu.Pro29@gmail.com" class="btn btn-primary magnetic">
+        <a href="mailto:mohammedjamiu.pro29@gmail.com" class="btn btn-primary magnetic">
           <i class="fas fa-envelope"></i> Send an Email
         </a>
         <a href="https://selar.com/m/mj-build" target="_blank" rel="noopener" class="btn btn-gold magnetic">
-          <i class="fas fa-store"></i> Visit Store
+          <i class="fas fa-store"></i> Visit Selar Store
         </a>
       </div>
     </section>
 
   </main>
 
+  <!-- ===== SINGLE-BAR FOOTER ===== -->
   <footer class="site-footer">
-    <div class="footer-inner">
-      <div class="footer-grid">
-
-        <div class="footer-col">
-          <a class="brand" href="#" onclick="showView('home'); return false;">
-            <div class="brand-mark">
-              <svg class="logo-svg" viewBox="0 0 48 48" aria-hidden="true">
-                <defs>
-                  <linearGradient id="logoGradF" x1="0%" y1="100%" x2="100%" y2="0%">
-                    <stop offset="0%" stop-color="#0E7A70"/>
-                    <stop offset="55%" stop-color="#14C4B2"/>
-                    <stop offset="100%" stop-color="#C9962C"/>
-                  </linearGradient>
-                </defs>
-                <path d="M24 3 L42 13 L42 35 L24 45 L6 35 L6 13 Z" fill="none" stroke="url(#logoGradF)" stroke-width="1.8" stroke-linejoin="round"/>
-                <path d="M16 30 L24 22 L32 30" stroke="url(#logoGradF)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
-                <path d="M16 23 L24 15 L32 23" stroke="url(#logoGradF)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" fill="none" opacity="0.65"/>
-                <circle cx="24" cy="37" r="1.8" fill="#C9962C"/>
-              </svg>
-            </div>
-            <div class="brand-text">
-              <span class="brand-name">EET<span>.DEV</span></span>
-              <span class="brand-tag">Mohammed Jamiu</span>
-            </div>
-          </a>
-          <p class="footer-brand-text">AI Automation Specialist &amp; Web Developer. Building practical digital systems for founders and small businesses.</p>
-          <div class="footer-socials">
-            <a href="https://wa.me/2347060480170" target="_blank" rel="noopener" class="footer-social wa" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
-            <a href="https://t.me/mj_tech_hustler" target="_blank" rel="noopener" class="footer-social tg" aria-label="Telegram"><i class="fab fa-telegram"></i></a>
-            <a href="mailto:mohammedjamiu.Pro29@gmail.com" class="footer-social gm" aria-label="Email"><i class="fas fa-envelope"></i></a>
-            <a href="https://selar.com/m/mj-build" target="_blank" rel="noopener" class="footer-social sl" aria-label="Selar Store"><i class="fas fa-store"></i></a>
-          </div>
-        </div>
-
-        <div class="footer-col">
-          <h5>Navigate</h5>
-          <div class="footer-links">
-            <a class="footer-link" onclick="showView('home'); return false;" href="#">Home</a>
-            <a class="footer-link" onclick="showView('about'); return false;" href="#">About</a>
-            <a class="footer-link" onclick="showView('services'); return false;" href="#">Services</a>
-            <a class="footer-link" onclick="showView('products'); return false;" href="#">Products</a>
-            <a class="footer-link" onclick="showView('projects'); return false;" href="#">Projects</a>
-            <a class="footer-link" onclick="showView('contact'); return false;" href="#">Contact</a>
-          </div>
-        </div>
-
-        <div class="footer-col">
-          <h5>Services</h5>
-          <div class="footer-links">
-            <a class="footer-link" onclick="showView('services'); return false;" href="#">Web Development</a>
-            <a class="footer-link" onclick="showView('services'); return false;" href="#">AI Automation</a>
-            <a class="footer-link" onclick="showView('services'); return false;" href="#">Copywriting</a>
-            <a class="footer-link" onclick="showView('services'); return false;" href="#">Resume Writing</a>
-            <a class="footer-link" onclick="showView('services'); return false;" href="#">SEO</a>
-            <a class="footer-link" onclick="showView('services'); return false;" href="#">Trading Education</a>
-          </div>
-        </div>
-
-        <div class="footer-col">
-          <h5>Get in Touch</h5>
-          <div class="footer-contact-item">
-            <i class="fas fa-map-marker-alt"></i><span>Ilorin, Nigeria</span>
-          </div>
-          <div class="footer-contact-item">
-            <i class="fab fa-whatsapp"></i>
-            <a href="https://wa.me/2347060480170" target="_blank" rel="noopener">+234 706 048 0170</a>
-          </div>
-          <div class="footer-contact-item">
-            <i class="fas fa-envelope"></i>
-            <a href="mailto:mohammedjamiu.Pro29@gmail.com">mohammedjamiu.Pro29@gmail.com</a>
-          </div>
-          <div class="footer-contact-item">
-            <i class="fas fa-bolt"></i><span>Available for new projects</span>
-          </div>
-        </div>
-
-      </div>
-
-      <div class="footer-bottom">
-        <p class="footer-copy">© <span id="year"></span> <strong>Mohammed Jamiu</strong> — EET.DEV. All rights reserved.</p>
-        <p class="footer-tagline"><span class="dot"></span> I build. I sell. I trade.</p>
+    <div class="footer-bar">
+      <p class="footer-copy">© <span id="year"></span> <strong>Mohammed Jamiu</strong> — MJ Build.io. All rights reserved.</p>
+      <p class="footer-tagline"><span class="dot"></span> I build. I sell. I scale.</p>
+      <div class="footer-socials">
+        <a href="https://www.youtube.com/@mj_build-ai" target="_blank" rel="noopener" class="footer-social yt" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+        <a href="https://www.instagram.com/mj_build.ai" target="_blank" rel="noopener" class="footer-social ig" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+        <a href="https://www.threads.net/@mj_build.ai" target="_blank" rel="noopener" class="footer-social th" aria-label="Threads"><i class="fab fa-threads"></i></a>
+        <a href="https://www.facebook.com/share/1EF5ceV2qT/" target="_blank" rel="noopener" class="footer-social fb" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+        <a href="https://www.tiktok.com/@mj_build.ai" target="_blank" rel="noopener" class="footer-social tt" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+        <a href="https://t.me/globalhustler" target="_blank" rel="noopener" class="footer-social tg" aria-label="Telegram"><i class="fab fa-telegram"></i></a>
+        <a href="https://wa.me/2347060480170" target="_blank" rel="noopener" class="footer-social wa" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+        <a href="mailto:mohammedjamiu.pro29@gmail.com" class="footer-social gm" aria-label="Email"><i class="fas fa-envelope"></i></a>
       </div>
     </div>
   </footer>
 
 </div>
 
+<!-- TOAST -->
 <div class="toast" id="toast">
   <i class="fas fa-check-circle"></i>
   <span>Copied!</span>
 </div>
 
+<!-- BACK TO TOP -->
 <button class="back-top" id="backTop" aria-label="Back to top" onclick="window.scrollTo({top:0,behavior:'smooth'})">
   <i class="fas fa-arrow-up"></i>
 </button>
@@ -1041,7 +973,7 @@ function initMagnetic() {
       const r = el.getBoundingClientRect();
       const x = e.clientX - r.left - r.width / 2;
       const y = e.clientY - r.top - r.height / 2;
-      el.style.transform = `translate(${x * 0.15}px, ${y * 0.15}px)`;
+      el.style.transform = 'translate(' + (x * 0.15) + 'px, ' + (y * 0.15) + 'px)';
     });
     el.addEventListener('mouseleave', () => { el.style.transform = ''; });
   });
@@ -1058,14 +990,14 @@ function initTilt() {
       const r = card.getBoundingClientRect();
       const x = (e.clientX - r.left) / r.width - 0.5;
       const y = (e.clientY - r.top) / r.height - 0.5;
-      card.style.transform = `perspective(900px) rotateX(${-y * 6}deg) rotateY(${x * 6}deg) translateY(-4px)`;
+      card.style.transform = 'perspective(900px) rotateX(' + (-y * 6) + 'deg) rotateY(' + (x * 6) + 'deg) translateY(-4px)';
     });
     card.addEventListener('mouseleave', () => { card.style.transform = ''; });
   });
 }
 
 /* ===== COPY EMAIL + TOAST ===== */
-const EMAIL = 'mohammedjamiu.Pro29@gmail.com';
+const EMAIL = 'mohammedjamiu.pro29@gmail.com';
 let toastTimer;
 function showToast(msg) {
   const t = document.getElementById('toast');
